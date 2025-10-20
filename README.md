@@ -1,2 +1,4 @@
 # Vurkac
 Vc 
+stop
+gel
